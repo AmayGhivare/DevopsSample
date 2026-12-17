@@ -1,0 +1,9 @@
+Name : CI/CD Pipeline
+
+on:
+  push:
+    branches:
+      - main
+    
+    jobs:
+      build:
